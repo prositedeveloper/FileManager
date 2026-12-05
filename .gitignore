@@ -1,6 +1,7 @@
 .vs/
 .vscode/
 build/
+build-qmake/
 cmake-build-*/
 out/
 bin/

@@ -26,6 +26,19 @@ Qt6-приложение для просмотра файловой систем
 
 ## Сборка в Windows
 
+Через файл проекта Qt Creator:
+
+```text
+Откройте FileManagerDemo.pro в Qt Creator и соберите проект через кнопку Run.
+```
+
+Через qmake и MinGW:
+
+```powershell
+& "C:\Qt\6.12.0\mingw_64\bin\qmake.exe" FileManagerDemo.pro
+& "C:\Qt\Tools\mingw1310_64\bin\mingw32-make.exe"
+```
+
 ```powershell
 cd C:\Users\ACER\Desktop\Laboratory10_FileManager
 & "C:\Qt\Tools\CMake_64\bin\cmake.exe" -S . -B build `
